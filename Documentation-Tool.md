@@ -15,6 +15,10 @@ Follow the steps showed in the YouTube Video below to have an idea about how to 
 link: [Using Sphinx](https://www.youtube.com/watch?v=PJ9nM7HoQ-Y)
 
 ## Source Code Documentation Example:
-`Source Code:`
+###  **`Source Code:`**
+![](https://github.com/Alvi4142/CSE327/blob/main/wiki_images/Source%20Code%20image.PNG)
+
+### **`HTML Documentation:`**
+![](https://github.com/Alvi4142/CSE327/blob/main/wiki_images/html%20documentation.PNG)
 
 
