@@ -57,15 +57,15 @@ Comments should be complete sentences. The first word should be capitalized, unl
 * 0 units to the specified value to avoid, for example, with a margin: 0; instead of margin: 0px;
 
 
-**Example-**
-/* Bad CSS */\
+**Example:**
+* *Bad CSS*\
 .selector, .selector-secondary, .selector[type=text]\
- {\
+ {
   padding:10px;\
   margin:0px 0px 10px;\
   box-shadow:0px 1px 2px #CCC,inset 0 1px 0 #FFFFFF\
-}\
-/* Good CSS */\
+}
+* *Good CSS*\
 .selector,\
 .selector-secondary,\
 .selector[type="text"]\
