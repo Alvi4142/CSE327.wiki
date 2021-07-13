@@ -4,12 +4,12 @@
 ### Variable Name: 
 Variable name should be in “lowercase” for single variable and for multiple variable  “lower_case_with_underscores” will be followed.
 
-**Example:**
-patient_name
+**Example:**\
+patient_name\
 patient_age
  
 ### Constants Name: 
-Constants are usually defined on a module level and written in all capital letters with underscores separating words..
+Constants are usually defined on a module level and written in all capital letters with underscores separating words.
 
 **Example:**
 PI
