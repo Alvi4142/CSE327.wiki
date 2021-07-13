@@ -11,16 +11,30 @@
 **Example-**
 
 /* Bad CSS */
-.selector, .selector-secondary, .selector[type=text] {
+
+.selector, .selector-secondary, .selector[type=text] 
+
+{
+
   padding:10px;
+
   margin:0px 0px 10px;
+
   box-shadow:0px 1px 2px #CCC,inset 0 1px 0 #FFFFFF
+
 }
+
 /* Good CSS */
-.selector,
-.selector-secondary,
-.selector[type="text"] {
+
+.selector,.selector-secondary,.selector[type="text"]
+
+{
+
   padding: 15px;
+
   margin-bottom: 15px;
-   box-shadow: 0 1px 2px #ccc, inset 0 1px 0 #fff;
+
+  box-shadow: 0 1px 2px #ccc, inset 0 1px 0 #fff;
+
 }
+
