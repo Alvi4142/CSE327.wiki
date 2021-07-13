@@ -44,7 +44,24 @@ Comments should be complete sentences. The first word should be capitalized, unl
 **Example:**
  
 #Faulty code\
-#Needs to work
+#Needs to work\
+
+Exception Names:
+Because exceptions should be treated as classes, the naming standard for classes applies. On the other hand, you should name your exceptions with the suffix "Error" (if the exception actually is an error).\
+**Example **
+
+try:
+file = open('filename.txt')
+file.write(“prescription”)
+    
+except Exception as e:
+print('Cannot open the file :', e)
+    
+finally:
+Make sure to close the file after
+file.close()
+
+
 
 
 ## Coding Standard for Bootstrap CSS
