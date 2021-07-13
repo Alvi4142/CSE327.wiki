@@ -61,8 +61,13 @@ finally:
 Make sure to close the file after\
 file.close()
 
+## Indentation:
+Use 4-space indentation and no tabs.\
+**Example**
 
-
+if (this_is_one_level and\
+….that_is_another_level):\
+….do_something()
 
 ## Coding Standard for Bootstrap CSS
 ### Grammar
