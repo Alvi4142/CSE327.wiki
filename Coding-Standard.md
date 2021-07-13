@@ -2,30 +2,33 @@
 ## Coding Standards for (Python) 
 ### Naming Convention:
 ### Variable Name: 
-Variable name should be in “lowercase” for single variable and for multiple variable  “lower_case_with_underscores” will be followed.\
+Variable name should be in “lowercase” for single variable and for multiple variable  “lower_case_with_underscores” will be followed.
 
 **Example:**\
 patient_name\
 patient_age
  
 ### Constants Name: 
-Constants are usually defined on a module level and written in all capital letters with underscores separating words.\
+Constants are usually defined on a module level and written in all capital letters with underscores separating words.
 
 **Example:**\
 PI\
 MAX_LIST
  
 ### Method Name: 
-For Method Name, lowercase should be used. lowercase with words separated by underscores as necessary to improve readability.\ 
+For Method Name, lowercase should be used. lowercase with words separated by underscores as necessary to improve readability. 
+
+
 **Example:**\
 def doctor_name():
  print(“My name is Karim”)
  
 ### Package and Module Name:
-All package names will be in “lowercase” as well as module names. The name size must be short. For multiple words, “lower_case_with_underscores” will be followed.\
+All package names will be in “lowercase” as well as module names. The name size must be short. For multiple words, “lower_case_with_underscores” will be followed.
 
 ### Class Name:
-For Class names, we will use one convention between  Pascal casing and Camel case convention.\
+For Class names, we will use one convention between  Pascal casing and Camel case convention.
+
 **Example:**\
 *Pascal Casing*\
 class MyPrescription:
@@ -36,8 +39,9 @@ class myPrescription:
 ..pres_list =1
  
 ### Comments:
-Comments should be complete sentences. The first word should be capitalized, unless it is an identifier that begins with a lowercase letter (never alter the case of identifiers!).\
-**Example:**\
+Comments should be complete sentences. The first word should be capitalized, unless it is an identifier that begins with a lowercase letter (never alter the case of identifiers!).
+
+**Example:**
  
 #Faulty code\
 #Needs to work
