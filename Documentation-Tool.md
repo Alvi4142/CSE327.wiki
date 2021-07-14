@@ -2,7 +2,7 @@
 
 ## Installation Process :
 
-Follow the steps showed in the YouTube Video below 
+For the Installation Process need to Follow some steps showed in the YouTube Video below 
 
 (Link Given):
 
