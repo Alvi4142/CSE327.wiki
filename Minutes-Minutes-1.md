@@ -1,4 +1,4 @@
-**Date/Location:** 11-Aug-2021, Discord.\
+**Date/Location:** 11-July-2021, Discord.\
 **Attendees:** Mainuzzaman Mahin(MM), Sajid Ansari(SA), Nusrat Pathan Meem(NM), Tamzid Alam Alvi(T1), Sabit-Bin-Hamid(S)\
 **Start Time:** 11:00 pm\
 **End Time:** 1:20 am
