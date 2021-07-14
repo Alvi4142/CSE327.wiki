@@ -13,6 +13,7 @@ Decisions Needed
 
 General Items
 =============
+
 * Need a Trello board created for this project and team. Actions and other details will be posted there. Columns used need to be decided. One member needs to create and invite other team members.
 * Need a workspace in Slack project to track the time the team uses. One member needs to create and invite team members (using email addresses). We need to decide when to create new channels (related to topics) in workplace and need to do all communications there.
 * All members need to have GitHub account for this project. One team member will create a repository in GitHub and invite the rest of the team members.
