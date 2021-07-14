@@ -1,6 +1,6 @@
 **Date & Location:** 7th July, Discord
 
-Information Updates/Reminders
+**Information Updates / Reminders**
 =============================
 
 * In the next 8-10 weeks, we are going to work on a special project
