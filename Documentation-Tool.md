@@ -2,7 +2,7 @@
 
 ## Installation Process :
 
-For the Installation Process need to Follow some steps showed in the YouTube Video below 
+For the Installation Process, we need to follow some steps showed in the YouTube Video below 
 
 (Link Given):
 
@@ -10,7 +10,7 @@ For the Installation Process need to Follow some steps showed in the YouTube Vid
 
 ## Using Sphinx :
 
-Follow the steps showed in the YouTube Video below to have an idea about how to generate documentation from python source codes using **`Sphnix`** documentation tool 
+Follow the steps showed in the YouTube Video below to have an idea about how to generate documentation from python source codes using **`Sphinx`** documentation tool 
 
 (Link Given) :
 
