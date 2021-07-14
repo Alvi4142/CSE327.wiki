@@ -18,10 +18,10 @@ Follow the steps showed in the YouTube Video below to have an idea about how to 
 
 ## Source Code Documentation Example :
 ###  **`Source Code :`**
-![](https://github.com/Alvi4142/CSE327/blob/main/wiki_images/Source%20Code%20image.PNG)
+![](https://github.com/Alvi4142/CSE327/blob/main/wiki_images/code%20which%20test.PNG)
 
 ### **`HTML Documentation:`**
-![](https://github.com/Alvi4142/CSE327/blob/main/wiki_images/html%20documentation.PNG)
+![](https://github.com/Alvi4142/CSE327/blob/main/wiki_images/Test%20module.PNG)
 
-### **`Source Code for Test:`**
-![](https://github.com/Alvi4142/CSE327/blob/main/wiki_images/Source%20code%20for%20Test.PNG)
+### **`HTML Source Code for Test:`**
+![](https://github.com/Alvi4142/CSE327/blob/main/wiki_images/sourse%20code%20for%20test.PNG)
