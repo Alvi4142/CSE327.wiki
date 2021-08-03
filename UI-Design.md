@@ -1,6 +1,4 @@
 ### UI Design
 
-Registration:
 
-
-UI for prescription
+UI for prescription :
