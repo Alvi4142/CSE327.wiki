@@ -13,7 +13,7 @@
 
 | Action  | Allocated team member(s) |Deadline|
 | :---:| :---: |:---:|
-| Use Case Diagram  | MM, NM, SA, S |05/08/2021|
+| Use Case Diagram  | MM, NM, SA, S, T1 |05/08/2021|
 | Use Case Details|  MM, NM, T1, SA, S  |06/08/2021|
 | Database Schema |  T1 |05/08/2021|
 | Create a Draft UI Design for "Sign UP" Use Case |  NM |05/08/2021|
