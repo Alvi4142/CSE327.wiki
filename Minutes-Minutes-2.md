@@ -15,7 +15,7 @@
 | :---:| :---: |:---:|
 | Use Case Diagram  | MM, NM, SA, S |05/08/2021|
 | Use Case Details|  MM, NM, T1, SA, S  |05/08/2021|
-| Database Schema |  T1, S |05/08/2021|
+| Database Schema |  T1 |05/08/2021|
 | Create a Draft UI Design for "Sign UP" Use Case |  NM |05/08/2021|
 | Create a Draft UI Design for "Log In" Use Case |  NM  |05/08/2021|
 | Create a Draft UI Design for "Medicine Search" Use Case  | SA |05/08/2021|
