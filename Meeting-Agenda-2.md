@@ -1,4 +1,4 @@
-# Meeting Agenda
+
 **Date/Location:** 01-August-2021, Discord.
 ## Information Updates/ Reminders 
 * In the next few days we are going to work on the use case diagram, use case details, UI design, and database schema.
