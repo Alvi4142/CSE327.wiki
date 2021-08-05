@@ -9,4 +9,4 @@
 * Allocate members to create Use case diagram and then choose the best one or combine the best ones.
 * Allocate each member to complete the use case details on the feature each is working.
 * Each member should come up with their UI (User Interface) draft.
-* Allocate 1/2 member to design homepage UI (User Interface) draft.
+* Allocate 1 member to create database schema
