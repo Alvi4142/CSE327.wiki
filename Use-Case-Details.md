@@ -224,10 +224,12 @@
 
 
 **Exception**:
+
 *User typed the medicine name wrong.
 
 
 **Precondition**:
+
 *Users have devices that support internet service.
 *Users have an internet connection.
 *Users are familiar with web browsing and can interact with website.
@@ -236,6 +238,7 @@
 
 
 **Postcondition**:
+
 *Successful: Users can search medicine and can see expected results.
 *Unsuccessful: Due to network error or user error, users can’t find particular doctor.
 *Exception: Have to refresh the page.	
@@ -257,6 +260,7 @@
 
 
 **Scenario**:
+
 *Users can select location from a dropdown menu.
 *Users can find multiple hospitals from the selected area.
 *Users can see the full address details.
@@ -265,10 +269,12 @@
 
 
 Exception:
+
 *User typed the wrong location.
 
 
 Precondition:
+
 *Users have devices that support internet service.
 *Users have an internet connection.
 *Users are familiar with web browsing and can interact with website.
@@ -277,6 +283,7 @@ Precondition:
 
 
 **Postcondition**:
+
 *Successful*: Users can find hospitals with reviews.
 *Unsuccessful: Due to network error or user error, users can’t find hospitals.
 *Exception: Have to refresh the page.
