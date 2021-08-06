@@ -218,13 +218,13 @@
 **Scenario**:
 
 *Users can search medicines.
-*Users can also find the generic name of medicines
-*Users can find the alternative medicines
-*Users can also see indications for the medicines
+*Users can also find the generic name of medicines.
+*Users can find the alternative medicines.
+*Users can also see indications for the medicines.
 
 
 **Exception**:
-*User typed the medicine name wrong
+*User typed the medicine name wrong.
 
 
 **Precondition**:
@@ -236,7 +236,7 @@
 
 
 **Postcondition**:
-*Successful: Users can search medicine and can see expected results
+*Successful: Users can search medicine and can see expected results.
 *Unsuccessful: Due to network error or user error, users can’t find particular doctor.
 *Exception: Have to refresh the page.	
 
@@ -257,15 +257,15 @@
 
 
 **Scenario**:
-*Users can select location from a dropdown menu
-*Users can find multiple hospitals from the selected area
-*Users can see the full address details
-*Users can also get directions through google map
-*User can see others reviews about the hospital
+*Users can select location from a dropdown menu.
+*Users can find multiple hospitals from the selected area.
+*Users can see the full address details.
+*Users can also get directions through google map.
+*User can see others reviews about the hospital.
 
 
 Exception:
-*User typed the wrong location
+*User typed the wrong location.
 
 
 Precondition:
@@ -277,7 +277,7 @@ Precondition:
 
 
 **Postcondition**:
-*Successful*: Users can find hospitals with reviews
+*Successful*: Users can find hospitals with reviews.
 *Unsuccessful: Due to network error or user error, users can’t find hospitals.
 *Exception: Have to refresh the page.
 
