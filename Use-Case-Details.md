@@ -209,7 +209,7 @@
    * Exception: Stay in the same page if possible.
 
 
-## Title: Search Medicine
+##  Title: Search Medicine
 
 
 **Actor**: User
@@ -217,43 +217,34 @@
 
 **Scenario**:
 
-*Users can search medicines.
-*Users can also find the generic name of medicines.
-*Users can find the alternative medicines.
-*Users can also see indications for the medicines.
+* Users can search medicines.
+* Users can also find the generic name of medicines.
+* Users can find the alternative medicines.
+* Users can also see indications for the medicines.
 
 
 **Exception**:
 
-*User typed the medicine name wrong.
+* User typed the medicine name wrong.
 
 
 **Precondition**:
 
-*Users have devices that support internet service.
-*Users have an internet connection.
-*Users are familiar with web browsing and can interact with website.
-*User has to register on the system.
-*User have to logged into the system.
+* Users have devices that support internet service.
+* Users have an internet connection.
+* Users are familiar with web browsing and can interact with website.
+* User has to register on the system.
+* User has to log into the system.
 
 
 **Postcondition**:
 
-*Successful: Users can search medicine and can see expected results.
-*Unsuccessful: Due to network error or user error, users can’t find particular doctor.
-*Exception: Have to refresh the page.	
+* Successful: Users can search medicine and can see expected results.
+* Unsuccessful: Due to network error or user error, users can’t find particular doctor.
+* Exception: Have to refresh the page.	
 
 
-
-
-
-
-
-
-
-
-
-##Title: Find hospitals
+## Title: Find hospitals
 
 
 **Actor**: User
@@ -261,32 +252,32 @@
 
 **Scenario**:
 
-*Users can select location from a dropdown menu.
-*Users can find multiple hospitals from the selected area.
-*Users can see the full address details.
-*Users can also get directions through google map.
-*User can see others reviews about the hospital.
+* Users can select location from a dropdown menu.
+* Users can find multiple hospitals from the selected area.
+* Users can see the full address details.
+* Users can also get directions through google map.
+* User can see others reviews about the hospital.
 
 
-Exception:
+**Exception:**
 
-*User typed the wrong location.
+* User typed the wrong location.
 
 
-Precondition:
+**Precondition:**
 
-*Users have devices that support internet service.
-*Users have an internet connection.
-*Users are familiar with web browsing and can interact with website.
-*User has to register on the system.
-*User have to logged into the system.
+* Users have devices that support internet service.
+* Users have an internet connection.
+* Users are familiar with web browsing and can interact with websites.
+* User has to register on the system.
+* User has to log into the system.
 
 
 **Postcondition**:
 
-*Successful*: Users can find hospitals with reviews.
-*Unsuccessful: Due to network error or user error, users can’t find hospitals.
-*Exception: Have to refresh the page.
+* Successful: Users can find hospitals with reviews.
+* Unsuccessful: Due to network error or user error, users can’t find hospitals.
+* Exception: Have to refresh the page.
 
 
 
