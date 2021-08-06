@@ -1,6 +1,6 @@
 # Use Case Details
 
-## Title:Registration/Sign up
+## Title: Registration/Sign up
 
 **Actor:** Doctor, User.
 
@@ -72,6 +72,34 @@
 * Unsuccessful: Due to network error or internet connectivity or lack of location knowledge users may be unable to choose location.
 * Users writing the wrong location name while choosing an area will not see their desired location.
 
+## Title:  Search Doctor
+
+**Actor:** User
+
+**Scenario:**
+
+* User can search doctor after choosing the area.
+* User can find chamber address of the doctor.
+* User can search doctor category/specialty wise.
+
+**Exception:**
+
+* User input error.
+* Wrong area won’t give details of particular doctor.
+
+**Precondition:**
+
+* Users have devices that support internet service.
+* Users have internet connection.
+* Users are familiar with web browsing and can interact with website.
+* User has to register on the system.
+* User have to logged into the system.
+
+**Postcondition:**
+
+* Successful: Users can search doctor successfully.
+* Unsuccessful: Due to network error or user error, users can’t find particular doctor.
+* Exception: Have to refresh the page.
 
 ## Title: Book Appointment
 
@@ -97,8 +125,8 @@
 
 **Post condition:**
 
-* Successful: User can consult with doctor successfully.
-* Unsuccessful: Due to server problem and doctors availability, user can’t consult with doctor from home. User can see an error message and system are asking for try again.
+* Successful: Users can book appointment with doctor successfully.
+* Unsuccessful: Due to server problem and doctors availability, user can’t book appointment with doctor from home. User can see an error message and system are asking for try again.
 * Exception: Have to refresh the page.
 
 ## Title: Set Appointment Time
@@ -123,8 +151,8 @@
 
 **Post condition:**
 
-* Successful: Doctors can consult with patients.
-* Unsuccessful: Due to network error or internet connectivity, doctors can’t consult with the patients.
+* Successful: Doctors can set appointment time with patients.
+* Unsuccessful: Due to network error or internet connectivity, doctors can’t set appointment with the patients.
 * Exception: Have to refresh the page.
 
 ## Title: Provide prescription
@@ -147,6 +175,11 @@
 * Doctors are logged in.
 * Doctor have the patient’s information.
 
+**Postcondition:**
+
+* Successful: Doctors can provide prescription to patients.
+* Unsuccessful: Due to network error or internet connectivity, doctor can’t provide prescription to patients.
+* Exception: Stay in the same page if possible.
 
 ## Title: Online payment
 
