@@ -3,7 +3,7 @@
 **Start Time:** 11:25 pm\
 **End Time:** 12:17 am
 ### Decisions
-* Elaborate discussion on how database setup should be done is discussed. 
+* Elaborate discussion on  database setup in mySQL is done. 
 ### Actions
 * complete database setup.
 
