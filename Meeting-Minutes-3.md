@@ -3,13 +3,13 @@
 **Start Time:** 11:25 pm\
 **End Time:** 12:17 am
 ### Decisions
-* Elaborate discussion on  database setup in mySQL is done. 
+* Elaborate discussion on  Database setup in mySQL is done. 
 ### Actions
-* complete database setup.
+* Complete Database Setup.
 
 | Action  | Allocated team member(s) |Deadline|
 | :---:| :---: |:---:|
-| Setup database.  | MM, NM, SA, S, T1 |21/08/2021|
+| Setup database.  | MM, NM, SA, S, T1 |22/08/2021|
 
 
  
