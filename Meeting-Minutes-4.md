@@ -3,13 +3,13 @@
 **Start Time:** 11:45 pm\
 **End Time:** 12:30 am
 ### Decisions
-* HTML CSS will be used for template UI designing.
+* HTML/CSS will be used for template UI designing.
 ### Actions
 * Complete the submitted UI design template in CSS.
 
 | Action  | Allocated team member(s) |Deadline|
 | :---:| :---: |:---:|
-| Create a Draft UI Design in CSS for "Sign UP" Use Case |  NM |27/08/2021|
+| Create a Front End Template in CSS for "Sign UP"  |  NM |27/08/2021|
 | Create a Draft UI Design in CSS for "Log In" Use Case |  NM  |27/08/2021|
 | Create a Draft UI Design in CSS for "Medicine Search" Use Case  | SA |27/08/2021|
 | Create a Draft UI Design in CSS for "User Experience" Use Case  | SA  |27/08/2021|
