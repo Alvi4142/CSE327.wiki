@@ -10,12 +10,12 @@
 | Action  | Allocated team member(s) |Deadline|
 | :---:| :---: |:---:|
 | Create a Front End Template in html/CSS for "Sign UP"  |  NM |27/08/2021|
-| Create a Draft UI Design in CSS for "Log In" Use Case |  NM  |27/08/2021|
-| Create a Draft UI Design in CSS for "Medicine Search" Use Case  | SA |27/08/2021|
-| Create a Draft UI Design in CSS for "User Experience" Use Case  | SA  |27/08/2021|
-| Create a Draft UI Design in CSS for "Doctor's Chamber" Use Case  | MM  |27/08/2021|
-| Create a Draft UI Design in CSS for "Hospital Address" Use Case  | MM  |27/08/2021|
-| Create a Draft UI Design in CSS for "Add Prescription" Use Case  | S  |27/08/2021|
-| Create a Draft UI Design in CSS for "View Prescription" Use Case  | S |27/08/2021|
-| Create a Draft UI Design in CSS for "Find Doctor" Use Case  |  T1  |27/08/2021|
-| Create a Draft UI Design in CSS for "Appointment " Use Case |  T1  |27/08/2021|
+| Create a Front End Template in html/CSS  "Log In"  |  NM  |27/08/2021|
+| Create a Front End Template in html/CSS  "Medicine Search"   | SA |27/08/2021|
+| Create a Front End Template in html/CSS  "User Experience"   | SA  |27/08/2021|
+| Create a Front End Template in html/CSS  "Doctor's Chamber"   | MM  |27/08/2021|
+| Create a Front End Template in html/CSS  "Hospital Address"   | MM  |27/08/2021|
+| Create a Front End Template in html/CSS  "Add Prescription"   | S  |27/08/2021|
+| Create a Front End Template in html/CSS  "View Prescription"   | S |27/08/2021|
+| Create a Front End Template in html/CSS  "Find Doctor"   |  T1  |27/08/2021|
+| Create a Front End Template in html/CSS  "Appointment "  |  T1  |27/08/2021|
