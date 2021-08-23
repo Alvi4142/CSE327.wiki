@@ -9,7 +9,7 @@
 
 | Action  | Allocated team member(s) |Deadline|
 | :---:| :---: |:---:|
-| Create a Front End Template in CSS for "Sign UP"  |  NM |27/08/2021|
+| Create a Front End Template in html/CSS for "Sign UP"  |  NM |27/08/2021|
 | Create a Draft UI Design in CSS for "Log In" Use Case |  NM  |27/08/2021|
 | Create a Draft UI Design in CSS for "Medicine Search" Use Case  | SA |27/08/2021|
 | Create a Draft UI Design in CSS for "User Experience" Use Case  | SA  |27/08/2021|
