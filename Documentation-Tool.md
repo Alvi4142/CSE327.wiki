@@ -12,9 +12,8 @@ For the Installation Process, we need to follow some steps showed in the YouTube
 
 Follow the steps showed in the YouTube Video below to have an idea about how to generate documentation from node js source codes using **`JSDoc`** documentation tool 
 
-(Link Given) :
-
-`link`  [Using JSDoc](https://www.youtube.com/watch?v=PJ9nM7HoQ-Y)
+(Link Given):
+[link](httpswww.youtube.comwatchv=Nqv6UkTROak)
 
 ## Source Code Documentation Example :
 ###  **`Source Code :`**
