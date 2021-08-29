@@ -6,7 +6,7 @@ For the Installation Process, we need to follow some steps showed in below
 
 (Link Given):
 
-`link`  [Installation](https://www.youtube.com/watch?v=klNmZOOpSos)
+`link`  [Installation](https://www.npmjs.com/package/jsdoc)
 
 ## Using JSDoc:
 
