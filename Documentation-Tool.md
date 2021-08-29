@@ -1,4 +1,4 @@
-# **Documentation Tool: `Sphinx`**
+# **Documentation Tool: `JSDoc`**
 
 ## Installation Process :
 
@@ -8,7 +8,7 @@ For the Installation Process, we need to follow some steps showed in the YouTube
 
 `link`  [Installation](https://www.youtube.com/watch?v=klNmZOOpSos)
 
-## Using Sphinx :
+## Using JSDoc:
 
 Follow the steps showed in the YouTube Video below to have an idea about how to generate documentation from python source codes using **`Sphinx`** documentation tool 
 
@@ -21,8 +21,8 @@ Follow the steps showed in the YouTube Video below to have an idea about how to 
 
 ![](https://github.com/Alvi4142/CSE327/blob/main/wiki_images/Source%20Code%20image.png)
 
-### **`HTML Documentation:`**
-![](https://github.com/Alvi4142/CSE327/blob/main/wiki_images/Test%20module.PNG)
+### **` Documentation:`**
+![](https://github.com/Alvi4142/CSE327/blob/main/wiki_images/documentation_Sabit.PNG)
 
 ### **`HTML Source Code for Test:`**
 ![](https://github.com/Alvi4142/CSE327/blob/main/wiki_images/sourse%20code%20for%20test.PNG)
