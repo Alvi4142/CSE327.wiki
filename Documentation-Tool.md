@@ -18,7 +18,6 @@ Follow the steps showed in the YouTube Video below to have an idea about how to 
 ## Source Code Documentation Example :
 ###  **`Source Code :`**
 
-![](https://github.com/Alvi4142/CSE327/blob/main/wiki_images/Source%20Code%20image.png)
 
 ### **` Documentation:`**
 ![](https://github.com/Alvi4142/CSE327/blob/main/wiki_images/documentation_Sabit.PNG)
