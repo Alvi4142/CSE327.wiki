@@ -3,8 +3,8 @@
 **Start Time:** 11:00 pm\
 **End Time:** 1:20 am
 ### Decisions
-* Python Programming Language is selected for our project.
-* Django is selected for our Framework.
+* JavaScript Programming Language is selected for our project.
+* Node.js is selected for our Framework.
 ### Actions
 * Research about at least two coding standards.
 * One documentation tool.
