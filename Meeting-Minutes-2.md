@@ -3,8 +3,8 @@
 **Start Time:** 11:30 pm\
 **End Time:** 12:10 am
 ### Decisions
-* Python standard format for coding will be used as Coding standard for the project.(Sample Format is uploaded in GitHub Wiki)
-* Documentation tool “Sphinx” is selected for the project
+* JavaScript standard format for coding will be used as Coding standard for the project.(Sample Format is uploaded in GitHub Wiki)
+* Documentation tool “JSdoc” is selected for the project
 ### Actions
 * Complete Use Case Diagram.
 * Complete Use Case Details.
