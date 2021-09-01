@@ -4,7 +4,7 @@
 **End Time:** 12:10 am
 ### Decisions
 * JavaScript standard format for coding will be used as Coding standard for the project.(Sample Format is uploaded in GitHub Wiki)
-* Documentation tool “JSdoc” is selected for the project
+* Documentation tool “JSDoc” is selected for the project
 ### Actions
 * Complete Use Case Diagram.
 * Complete Use Case Details.
