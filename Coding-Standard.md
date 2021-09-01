@@ -1,12 +1,12 @@
 # Coding Standards
-## Coding Standards for (Python) 
+## Coding Standards for (JavaScript) 
 ### Naming Convention:
 ### Variable Name: 
-Variable name should be in **“lowercase”** for single variable and for multiple variable  **“lower_case_with_underscores”** will be followed.
+Variable name should be in **“lowercase”** for single variable and for multiple variable  **“CamelCase”** will be followed.
 
 **Example:**\
-`patient_name`\
-`patient_age`
+`patientName`\
+`patientAge`
  
 ### Constants Name: 
 Constants are usually defined on a module level and written in all capital letters with underscores separating words.
@@ -20,11 +20,12 @@ For Method Name, **"lowercase"** should be used. lowercase with words separated 
 
 
 **Example:**\
-def doctor_name():\
- print(“My name is Karim”)
+function toCelsius(fahrenheit){\
+  return (5 / 9) * (fahrenheit - 32);\
+}
  
 ### Package and Module Name:
-All package names will be in **“lowercase”** as well as module names. The name size must be short. For multiple words, **“lower_case_with_underscores”** will be followed.
+All package names will be in **“lowercase”** as well as module names. The name size must be short. For multiple words, **“CamelCase”** will be followed.
 
 ### Class Name:
 For Class names, we will use one convention between  Pascal casing and Camel case convention.
@@ -43,23 +44,18 @@ Comments should be complete sentences. The first word should be capitalized, unl
 
 **Example:**
  
-`#Faulty code`\
-`#Needs to work`
+`//Faulty code`\
+`//Needs to work`
 
 Exception Names:
 Because exceptions should be treated as classes, the naming standard for classes applies. On the other hand, you should name your exceptions with the suffix "Error" (if the exception actually is an error).\
-**Example **
 
-try:\
-file = open('filename.txt')\
-file.write(“prescription”)\
-    
-except Exception as e:\
-print('Cannot open the file :', e)\
-    
-finally:
-Make sure to close the file after\
-file.close()
+###File Convention:
+HTML files should have a .html extension (.htm is allowed).\
+CSS files should have a .css extension.\
+JavaScript files should have a .js extension.
+
+
 
 ## Indentation:
 Use 4-space indentation and no tabs.\
@@ -69,7 +65,7 @@ if (this_is_one_level and\
 ….that_is_another_level):\
 ….do_something()
 
-## Coding Standard for Bootstrap CSS
+## Coding Standard for HTML\CSS
 ### Grammar
 * Each statement brace adds a gap in front of the block for readability. 
 * The selector is grouped separately on a line selector.
