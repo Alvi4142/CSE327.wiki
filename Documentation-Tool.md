@@ -1,4 +1,4 @@
-# **Documentation Tool: `JSDoc`**
+# **Documentation Tool: `JSDoc and Swagger`**
 
 ## Installation Process :
 
@@ -6,7 +6,9 @@ For the Installation Process, we need to follow some steps showed in below
 
 (Link Given):
 
-`link`  [Installation](https://www.npmjs.com/package/jsdoc)
+`link JSDoc`  [Installation](https://www.npmjs.com/package/jsdoc)
+
+`link Swagger` [Installation](https://swagger.io/docs/open-source-tools/swagger-editor/)
 
 ## Using JSDoc:
 
