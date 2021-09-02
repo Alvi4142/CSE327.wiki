@@ -25,4 +25,5 @@ Follow the steps showed in the YouTube Video below to have an idea about how to 
 ### **` Documentation:`**
 ![](https://github.com/Alvi4142/CSE327/blob/main/wiki_images/documentation_Sabit.PNG)
 
+![](https://github.com/Alvi4142/CSE327/blob/MediSolution/wiki_images/swagger%202.PNG)
 
