@@ -18,3 +18,39 @@ Unit code:
 Output:
 
 ![](https://github.com/Alvi4142/CSE327/blob/main/wiki_images/result.JPG)
+
+### Hospital Search Unit Test(by Nusrat)
+Unit code:
+
+![](https://github.com/Alvi4142/CSE327/blob/main/wiki_images/unit%20code.JPG)
+
+Output:
+
+![](https://github.com/Alvi4142/CSE327/blob/main/wiki_images/result.JPG)
+
+### Hospital Search Unit Test(by Sabit)
+Unit code:
+
+![](https://github.com/Alvi4142/CSE327/blob/main/wiki_images/unit%20code.JPG)
+
+Output:
+
+![](https://github.com/Alvi4142/CSE327/blob/main/wiki_images/result.JPG)
+
+### Hospital Search Unit Test(by Sajid)
+Unit code:
+
+![](https://github.com/Alvi4142/CSE327/blob/main/wiki_images/unit%20code.JPG)
+
+Output:
+
+![](https://github.com/Alvi4142/CSE327/blob/main/wiki_images/result.JPG)
+
+### Hospital Search Unit Test(by Tamzid)
+Unit code:
+
+![](https://github.com/Alvi4142/CSE327/blob/main/wiki_images/unit%20code.JPG)
+
+Output:
+
+![](https://github.com/Alvi4142/CSE327/blob/main/wiki_images/result.JPG)
