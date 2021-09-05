@@ -38,10 +38,13 @@ Output: Fail
 
 ### Medicine Search Unit Test(by Sajid)
 Unit code:
-
+![](https://github.com/Alvi4142/CSE327/blob/MediSolution/wiki_images/searchMedicinecode.JPG)
 
 
 Output:
+![](https://github.com/Alvi4142/CSE327/blob/MediSolution/wiki_images/searchMedicineresult.JPG)
+
+![](https://github.com/Alvi4142/CSE327/blob/MediSolution/wiki_images/searchMedicineresultsss.JPG)
 
 
 
