@@ -30,10 +30,10 @@ Output:
 
 ### getprescription Unit Test(by Sabit)
 Unit code:
+![](https://github.com/Alvi4142/CSE327/blob/MediSolution/wiki_images/unit%20test%20sabit%20bin%20Hamid.PNG)
 
 
-
-Output:
+Output: Fail
 
 
 
