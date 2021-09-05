@@ -21,10 +21,10 @@ Output:
 
 ### login Unit Test(by Nusrat)
 Unit code:
-https://github.com/Alvi4142/CSE327/blob/MediSolution/wiki_images/coderun.JPG
+![](https://github.com/Alvi4142/CSE327/blob/MediSolution/wiki_images/coderun.JPG)
 
 Output:
-https://github.com/Alvi4142/CSE327/blob/MediSolution/wiki_images/error.JPG
+![](https://github.com/Alvi4142/CSE327/blob/MediSolution/wiki_images/error.JPG)
 
 
 ### getprescription Unit Test(by Sabit)
